@@ -29,21 +29,7 @@ function createGrids(gridSize) {
 
     containerDiv.innerHTML =''
 
-    if ((containerHeight % gridSize) === 0) {
-        
-        rowHeight = containerHeight/gridSize;
-
-    } else {
-        containerHeight = containerHeight - (containerHeight % gridSize);
-        containerWidth = containerHeight;
-
-        containerDiv.style.width = `${containerWidth}px`;
-        containerDiv.style.height = `${containerHeight}px`;
-
-        rowHeight = containerHeight/gridSize;
-
-    }
-
+    rowHeight = containerHeight/gridSize;
 
     for(i=1; i<=gridSize; i++){
         divRow = document.createElement('div');
@@ -66,9 +52,26 @@ function createGrids(gridSize) {
 
     allSquares.forEach((square) => {
         square.addEventListener('mouseenter', () => {
-            square.style.backgroundColor = 'red';
+            const r = getRandomInt(0, 256);
+            const g = getRandomInt(0, 256);
+            const b = getRandomInt(0, 256);
             
+            let oldOpacity = square.style.opacity;
+            let newOpacity = 0.1;
+
+            if (oldOpacity) {
+                newOpacity = parseFloat(oldOpacity) + 0.1;
+            }
+
+            square.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+            square.style.opacity = newOpacity;
         });
     });
 
+};
+
+function getRandomInt(min, max) {
+  const minCeiled = Math.ceil(min);
+  const maxFloored = Math.floor(max);
+  return Math.floor(Math.random() * (maxFloored - minCeiled) + minCeiled); // The maximum is exclusive and the minimum is inclusive
 };

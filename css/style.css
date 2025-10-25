@@ -1,7 +1,7 @@
 .squarediv {
     border-style: solid;
     border-color: grey;
-    border-width: 1px;
+    border-width: 0.1px;
     height: 100%;
     width: 100%;
     border-collapse: collapse;
