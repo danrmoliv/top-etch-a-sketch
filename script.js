@@ -41,3 +41,13 @@ for(i=1; i<=gridSize; i++){
     containerDiv.appendChild(divRow);
 };
 
+
+allSquares = document.querySelectorAll('.squarediv');
+
+allSquares.forEach((square) => {
+    square.addEventListener('click', () => {
+        square.style.backgroundColor = 'red';
+        
+    });
+});
+
