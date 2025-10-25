@@ -1,0 +1,28 @@
+.squarediv {
+    border-style: solid;
+    border-color: grey;
+    border-width: 1px;
+    height: 100%;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.row {
+    display: flex;
+    border-collapse: collapse;
+    height: 40px;
+}
+
+.container{
+    border-style: solid;
+    border-color: grey;
+    border-width: 1px;
+    margin: auto;
+    border-collapse: collapse;
+    height: 600px;
+    width: 600px;
+}
+
+body{
+    display: flex;
+}
