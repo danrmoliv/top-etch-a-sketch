@@ -13,6 +13,13 @@
     height: 40px;
 }
 
+.container2{
+    display: flex;
+    margin-left: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
 .container{
     border-style: solid;
     border-color: grey;
@@ -23,6 +30,14 @@
     width: 600px;
 }
 
-body{
-    display: flex;
+button{
+    margin: auto;
+    padding: 10px;
+    background-color: #0d6efd;
+    color: #fff;
+    border-color: #0d6efd;
+    border-radius: 10px;
+    font-weight: 400;
+    font-size: 20px;
 }
+
